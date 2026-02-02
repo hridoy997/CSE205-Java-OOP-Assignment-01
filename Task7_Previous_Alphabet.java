@@ -4,8 +4,7 @@ public class Task7_Previous_Alphabet {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter a character: ");
-        String str = sc.nextLine();
-        String s = str.toLowerCase();
+        String s = sc.nextLine().toLowerCase();
 
         String result = "";
 
