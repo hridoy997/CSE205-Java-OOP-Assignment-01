@@ -5,7 +5,8 @@ public class Task5_Sum_Average_Min_Max {
         Scanner sc = new Scanner(System.in);
         int sum = 0, min = Integer.MAX_VALUE, max = Integer.MIN_VALUE;
 
-        for (int i = 0; i < 10; i++) {
+        for (int i = 1; i <= 10; i++) {
+            System.out.print("Enter number " + i + ": ");
             int n = sc.nextInt();
             sum += n;
             if (n < min) min = n;
